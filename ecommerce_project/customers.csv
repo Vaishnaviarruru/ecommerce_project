@@ -1,0 +1,21 @@
+customer_id,name,email,city,signup_date
+1,Arjun Mehra,arjun.mehra@gmail.com,Mumbai,2023-04-12
+2,Neha Sharma,neha.sharma@gmail.com,Bangalore,2023-08-15
+3,Vedant Rathi,vedant.rathi@gmail.com,Pune,2024-01-11
+4,Sana Kapoor,sana.kapoor@gmail.com,Delhi,2023-12-27
+5,Divya Nair,divya.nair@gmail.com,Chennai,2024-03-19
+6,Rahul Singh,rahul.singh@gmail.com,Jaipur,2023-06-02
+7,Aditi Patel,aditi.patel@gmail.com,Ahmedabad,2023-09-21
+8,Saurabh Desai,saurabh.desai@gmail.com,Surat,2024-02-15
+9,Isha Jain,isha.jain@gmail.com,Hyderabad,2023-05-10
+10,Abhishek Sinha,abhishek.sinha@gmail.com,Lucknow,2023-10-28
+11,Meera Pillai,meera.pillai@gmail.com,Kochi,2024-05-09
+12,Vikas Gupta,vikas.gupta@gmail.com,Indore,2024-04-04
+13,Pooja Bansal,pooja.bansal@gmail.com,Bhopal,2023-07-16
+14,Aniket Chatterjee,aniket.chatterjee@gmail.com,Kolkata,2024-01-23
+15,Simran Kaur,simran.kaur@gmail.com,Amritsar,2023-11-30
+16,Manoj Shetty,manoj.shetty@gmail.com,Mangalore,2024-05-04
+17,Swati Verma,swati.verma@gmail.com,Noida,2024-02-22
+18,Himanshu Yadav,himanshu.yadav@gmail.com,Kanpur,2023-05-24
+19,Krina Vora,krina.vora@gmail.com,Rajkot,2025-01-12
+20,Prateek Das,prateek.das@gmail.com,Guwahati,2024-06-18

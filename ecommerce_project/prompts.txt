@@ -1,0 +1,66 @@
+step-2 prompt(data generation)
+Generate 5 realistic synthetic e-commerce datasets in CSV format (around 50 rows each) with proper foreign key relationships.
+
+Files and columns:
+
+1. customers.csv  
+(customer_id, name, email, city, signup_date)
+
+2. products.csv  
+(product_id, product_name, category, price)
+
+3. orders.csv  
+(order_id, customer_id, order_date, order_status)
+
+4. order_items.csv  
+(order_item_id, order_id, product_id, quantity, item_price)
+
+5. payments.csv  
+(payment_id, order_id, payment_method, payment_status, amount)
+
+Rules:
+- Maintain strict referential integrity across all tables.
+- Use realistic Indian customer names and Indian cities.
+- Product prices must be between 100 and 5000.
+- Dates must be between 2023 and 2025.
+- Every order must have at least one order item and one payment.
+- Output each dataset separately in valid CSV format.
+- Do NOT explain anything.
+- Do NOT summarize.
+- Only output raw CSV data.
+
+
+step-3 prompt(ingest data)
+Write a complete Python script named ingest.py that ingests five CSV files into a SQLite database named ecommerce.db.
+
+The CSV files are:
+- customers.csv (customer_id, name, email, city, signup_date)
+- products.csv (product_id, product_name, category, price)
+- orders.csv (order_id, customer_id, order_date, order_status)
+- order_items.csv (order_item_id, order_id, product_id, quantity, item_price)
+- payments.csv (payment_id, order_id, payment_method, payment_status, amount)
+
+Requirements:
+- Use sqlite3 and pandas.
+- Drop all tables if they already exist.
+- Create tables with the exact column names listed above.
+- Use proper PRIMARY KEY and FOREIGN KEY constraints.
+- Load each CSV file into its respective table.
+- After inserting each table, print the row count.
+- At the end, print: "✅ SQLite database created successfully."
+- Output ONLY the Python code.
+
+step-4 prompt(sql join querry)
+Generate a single SQL query for SQLite that:
+
+- Joins customers, orders, order_items, products, and payments.
+- Calculates for each customer:
+  - Total number of orders
+  - Total revenue generated
+- Includes only records where payment_status = 'Paid'
+- Displays exactly these columns:
+  customer_name, city, total_orders, total_revenue
+- Sorts the result by highest total_revenue in descending order.
+- Output ONLY the SQL query.
+- Do NOT explain anything.
+
